@@ -1,0 +1,8 @@
+/* The built-in "Go to slide" dialog (triggered by the 'g' key) only moves
+   -5rem up when closed. When its result list is tall, part of it still
+   overlaps the slide. Force it fully off-screen and non-interactive when
+   it carries Slidev's own "closed" position class. */
+#slidev-goto-dialog.-top-20 {
+  visibility: hidden;
+  pointer-events: none;
+}

@@ -1,6 +1,8 @@
 ---
 # try also 'default' to start simple
 theme: seriph
+# force light theme regardless of system/browser preference or toggle
+colorSchema: light
 # random image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
 background: https://cover.sli.dev

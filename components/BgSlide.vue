@@ -5,7 +5,7 @@ withDefaults(
     overlay?: string
   }>(),
   {
-    src: '/images/back.png',
+    src: '/images/back_v2.png',
     overlay: 'bg-black/15',
   },
 )
