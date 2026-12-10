@@ -2,6 +2,6 @@
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],
-  "buildCommand": "npm run build; echo '--- dist root ---'; ls -la dist; echo '--- dist/images ---'; ls -la dist/images 2>&1; true",
+  "buildCommand": "npm run build",
   "outputDirectory": "dist"
 }
